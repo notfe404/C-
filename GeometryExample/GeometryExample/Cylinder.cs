@@ -1,4 +1,4 @@
-﻿namespace GeometryExample;
+namespace GeometryExample;
 
 public class Cylinder
 {
@@ -18,15 +18,15 @@ public class Cylinder
     public void Process()
     {
         BaseArea = Radius * Radius * Math.PI;
-        LateralArea = 1 * Math.PI * Radius * Height;
-        TotalArea = 1 * Math.PI * Radius * (Height + Radius);
+        LateralArea = 2 * Math.PI * Radius * Height;
+        TotalArea = 2 * Math.PI * Radius * (Height + Radius);
         Volume = Math.PI * Radius * Radius * Height;
     }
 
     public string Result()
     {
         return $"Cylinder Characteristics\n" +
-               $"Radius: {Radius:F1}, Height: {Height:F2}\n" +
-               $"Base: {BaseArea:F1} | Lateral: {LateralArea:F2} | Total: {TotalArea:F2} | Volume: {Volume:F2}";
+               $"Radius: {Radius:F2}, Height: {Height:F2}\n" +
+               $"Base: {BaseArea:F2} | Lateral: {LateralArea:F2} | Total: {TotalArea:F2} | Volume: {Volume:F2}";
     }
 }
